@@ -181,3 +181,9 @@ No extra libraries are needed: only the Python standard library (Python 3.9 or l
 ## Acknowledgements
 
 Built for the Optional Excellence Track of SDAIA Academy AE-203, from the project brief prepared by Meaad Saad Al-Marri.
+
+## Training program
+
+This project was completed for the Optional Excellence Track of the **Building AI Systems and Agents** program (بناء أنظمة ووكلاء الذكاء الاصطناعي), delivered by **SDAIA Academy** as an in-person program in Riyadh, 6–9 December 2026.
+
+Training-program reference: [SDAIA Academy on GitHub](https://github.com/SDAIAAcademy)
