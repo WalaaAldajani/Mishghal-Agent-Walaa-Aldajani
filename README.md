@@ -1,8 +1,10 @@
 # Mishghal | مِشغل
 ### Innovation Lab Resource Booking Agent
 
-**Course:** SDAIA Academy AE-203, Building AI Agent Systems (Optional Excellence Track)  
+**Course:** SDAIA Academy AE-203, Building AI Systems and Agents (Optional Excellence Track)  
 **Developer:** Walaa Aldajani | ولاء محسن الدعجاني (individual work)
+
+**Open in Colab:** [Mishghal.ipynb](https://colab.research.google.com/github/WalaaAldajani/Mishghal-Agent-Walaa-Aldajani/blob/main/Mishghal.ipynb) · **Documents:** [Technical report](docs/TECHNICAL_REPORT.md) · [Requirements and evidence](docs/RUBRIC_COMPLIANCE.md) · [Submission manifest](submission_manifest.json) · [Evaluation log](runs.jsonl)
 
 Mishghal is a bilingual (Arabic/English) agent for a fictional university's Innovation Lab. It answers policy questions from approved texts with a citation, checks resource availability from a separate table, and prepares a booking request that it records in a local simulation **only after explicit confirmation**. It never promises a real booking and never invents information.
 
@@ -168,11 +170,14 @@ data/availability.csv   availability slots
 prompts/mishghal.v1.md  the agent's instructions, version 1
 tests/cases.json        12 acceptance examples + 13 of my own cases
 runs.jsonl              the evaluation log from the last run
+docs/TECHNICAL_REPORT.md   full technical report
+docs/RUBRIC_COMPLIANCE.md  each requirement with its evidence
+submission_manifest.json   every file with size and SHA-256
 ```
 
 ## How to run
 
-Open `Mishghal.ipynb` in Google Colab and choose **Runtime → Run all**. In Colab, the first code cell downloads this repository so the data files are available. Locally, run the notebook from the repository folder.
+Open [`Mishghal.ipynb` in Google Colab](https://colab.research.google.com/github/WalaaAldajani/Mishghal-Agent-Walaa-Aldajani/blob/main/Mishghal.ipynb) and choose **Runtime → Run all**. In Colab, the first code cell downloads this repository so the data files are available. Locally, run the notebook from the repository folder.
 
 The last section, **Try Mishghal yourself**, has a message box in Colab: type any message in Arabic or English, run the cell, and see Mishghal's answer, the tools it used and why. Outside Colab, call `try_mishghal("your message")`.
 
@@ -180,7 +185,7 @@ No extra libraries are needed: only the Python standard library (Python 3.9 or l
 
 ## Acknowledgements
 
-Built for the Optional Excellence Track of SDAIA Academy AE-203, from the project brief prepared by Meaad Saad Al-Marri.
+Built for the Optional Excellence Track of SDAIA Academy AE-203, from the track's project brief.
 
 ## Training program
 

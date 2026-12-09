@@ -1,0 +1,76 @@
+{
+  "project": "Mishghal",
+  "developer": "Walaa Aldajani | ولاء محسن الدعجاني",
+  "course": "SDAIA Academy AE-203, Building AI Systems and Agents (Optional Excellence Track)",
+  "generated_at": "2026-12-09T18:36:04+00:00",
+  "checks": {
+    "acceptance_cases": "12/12",
+    "own_cases": "13/13",
+    "log_lines_passed": "29/29",
+    "notebook_code_cells_executed": "17/17",
+    "stored_error_outputs": 0
+  },
+  "file_count_excluding_manifest": 12,
+  "files": [
+    {
+      "file": "Mishghal.ipynb",
+      "size_bytes": 84501,
+      "sha256": "44bd595f7288a797b477e0a365770497d9cf80d62d3731167a9035241b1b698e"
+    },
+    {
+      "file": "README.md",
+      "size_bytes": 12363,
+      "sha256": "67d496540c3ed31effd3beaab91b1ec9241fb243551eb6ffd0bf76e911df63a8"
+    },
+    {
+      "file": "data/availability.csv",
+      "size_bytes": 298,
+      "sha256": "9e308534603db0291286a916f511cde35bb3b38f08beded274b9afa2149e9c6f"
+    },
+    {
+      "file": "data/learners.csv",
+      "size_bytes": 49,
+      "sha256": "73e99daa1b51e92de07fa971a52e0f3bac1d8aafc4952619f9805657fd60354e"
+    },
+    {
+      "file": "data/policies.md",
+      "size_bytes": 649,
+      "sha256": "726451e9a84dd6f29059b5308371daf9fb90eb5e98fcb8240b8140a6bd55614f"
+    },
+    {
+      "file": "data/policies_ar.md",
+      "size_bytes": 860,
+      "sha256": "ce4c2f1b3b972a206ab73949ce0eeeadc6371a46f80530752745faf5d56ce3f8"
+    },
+    {
+      "file": "data/resources.csv",
+      "size_bytes": 122,
+      "sha256": "16d8508a20c2b243bc875c03f0c2cbd5aa9fbbd26beb3b055e4f5d314ffb653e"
+    },
+    {
+      "file": "docs/RUBRIC_COMPLIANCE.md",
+      "size_bytes": 3687,
+      "sha256": "46dce2a657ec885e4cb8edc7fc6d00a1fc2beef8f8eaa483e9a04919f225ea99"
+    },
+    {
+      "file": "docs/TECHNICAL_REPORT.md",
+      "size_bytes": 11070,
+      "sha256": "a9ce6bcfee77e65a2d5bad8c2f86f89672336881e433702e6e5a0ae0096cc387"
+    },
+    {
+      "file": "prompts/mishghal.v1.md",
+      "size_bytes": 3041,
+      "sha256": "655325413815d42a2dad9db62a18219f3fb50047725c869b13ffde626483f558"
+    },
+    {
+      "file": "runs.jsonl",
+      "size_bytes": 23814,
+      "sha256": "4fd94c7cdc6cafbd112a5de66c9f0de952ba4b4055dced7d7956e78b76bb968c"
+    },
+    {
+      "file": "tests/cases.json",
+      "size_bytes": 8166,
+      "sha256": "6b452edd04b0c066ab85397db98e1d7a39f53332e9527922bf1a6d9e08a7fec2"
+    }
+  ]
+}
