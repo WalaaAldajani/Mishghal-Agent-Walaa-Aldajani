@@ -2,7 +2,7 @@
 ### Innovation Lab Resource Booking Agent
 
 **Course:** SDAIA Academy AE-203, Building AI Agent Systems (Optional Excellence Track)  
-**Developer:** Walaa Aldajani (individual work)
+**Developer:** Walaa Aldajani | ولاء محسن الدعجاني (individual work)
 
 Mishghal is a bilingual (Arabic/English) agent for a fictional university's Innovation Lab. It answers policy questions from approved texts with a citation, checks resource availability from a separate table, and prepares a booking request that it records in a local simulation **only after explicit confirmation**. It never promises a real booking and never invents information.
 
